@@ -10,7 +10,7 @@ import java.util.List;
 public class FacultyService {
 
     private final FacultyRepository repository;
-
+    //constructor
     public FacultyService(FacultyRepository repository) {
         this.repository = repository;
     }
